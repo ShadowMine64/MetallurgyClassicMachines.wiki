@@ -4,7 +4,7 @@ The chests in this mod are -
 * Brass
 * Electrum
 * Gold
-* Steel
+* Platinum
 * Silver
 
 With sizes of (In the same order) -
