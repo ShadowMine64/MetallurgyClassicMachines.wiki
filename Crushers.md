@@ -25,6 +25,6 @@
 ##Fuels
 #####Fuels are the only ways to give the crushers power, as more tech mods grow, I will add them as power
 #####The list of power and their mB input are as follows
-######Resource ---- Stone/Copper/Bronze/Iron/Steel Input
-* Coal - 250/375/500/625/750
-* Lava Buckets - 600/900/1200/1500/1800/2100
+Resource--|-- Stone/Copper/Bronze/Iron/Steel Input
+* Coal -- 250 - 375  - 500 - 625 - 750
+* Lava Bucket -- 600 - 900 - 1200 - 1500 - 1800 - 2100
